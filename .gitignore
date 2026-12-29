@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
+.env.local
+
+# Personal project context
+MDP_STUDIO_CONTEXT.md
